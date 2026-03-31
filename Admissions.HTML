@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>College Website</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            line-height: 1.6;
+            background-color: #f4f4f9;
+        }
+
+        /* Navigation Bar */
+        nav {
+            background-color: #f10808;
+            color: white;
+            padding: 15px 0;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+            justify-content: center;
+            margin: 0;
+            padding: 0;
+        }
+
+        nav ul li {
+            margin: 0 20px;
+        }
+
+        nav ul li a {
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+            padding: 5px 10px;
+            border-radius: 5px;
+        }
+
+        nav ul li a:hover {
+            background-color: #f30909;
+            color: yellow;
+        }
+
+        /* Sections */
+        section {
+            padding: 50px 20px;
+            max-width: 1000px;
+            margin: auto;
+        }
+
+        h1, h2 {
+            color: #d20b0b;
+        }
+
+        .section {
+            background-color: #fff;
+            padding: 25px 30px;
+            margin-bottom: 30px;
+            border-radius: 8px;
+            box-shadow: 0 2px 6px rgba(242, 11, 11, 0.1);
+        }
+
+        ul, ol {
+            line-height: 1.8;
+        }
+
+        /* Footer */
+        footer {
+            text-align: center;
+            padding: 20px;
+            background-color: #e60909;
+            color: white;
+        }
+
+        /* Buttons */
+        .btn {
+            display: inline-block;
+            background-color: #e41115;
+            color: white;
+            padding: 10px 20px;
+            margin: 10px 0;
+            text-decoration: none;
+            border-radius: 5px;
+        }
+
+        .btn:hover {
+            background-color: #e90f0f;
+            color: yellow;
+        }
+    </style>
+</head>
+<body>
+
+
+
+<!-- Home Section -->
+<section id="home" class="section">
+    <h1> Admissions - SVSMD's Polytechnic College</h1>
+    <p>SVSMD's College is committed to providing quality education and a vibrant campus life. Explore our programs, student activities, and opportunities to grow both academically and personally.</p>
+    <a href="#admissions" class="btn">Apply Now</a>
+</section>
+
+<!-- Admissions Section -->
+<section id="admissions" class="section">
+    <h2>Admission Requirements</h2>
+    <ul>
+        <li>Completed application form</li>
+        <li>Official academic transcripts</li>
+        <li>Proof of English proficiency (if applicable)</li>
+        <li>Letters of recommendation</li>
+        <li>Personal statement or essay</li>
+        <li>Application fee payment</li>
+    </ul>
+
+    <h2>Admission Process</h2>
+    <ol>
+        <li>Submit the online application along with required documents.</li>
+        <li>Pay the application fee.</li>
+        <li>Shortlisted candidates may be called for an interview or test.</li>
+        <li>Admission decision is communicated via email or portal.</li>
+        <li>Complete enrollment and fee payment after acceptance.</li>
+    </ol>
+</section>
+
+<!-- Campus Life Section -->
+<section id="campuslife" class="section">
+    <h2>Clubs</h2>
+    <ul>
+        <li>Drama & Theatre Club</li>
+        <li>Music and Dance Club</li>
+        <li>Robotics and Coding Club</li>
+        <li>Photography Club</li>
+        <li>Debate and Literary Society</li>
+        <li>Sports and Fitness Club</li>
+    </ul>
+
+    <h2>Activities</h2>
+    <ul>
+        <li>Annual Cultural Fest</li>
+        <li>Sports Tournaments</li>
+        <li>Workshops and Seminars</li>
+        <li>Community Service Programs</li>
+        <li>Student Exhibitions</li>
+    </ul>
+
+    <h2>Student Life</h2>
+    <ul>
+        <li>Vibrant campus with modern facilities</li>
+        <li>Hostels and recreational areas</li>
+        <li>Health and wellness programs</li>
+        <li>Opportunities for leadership and personal growth</li>
+        <li>Active student council and clubs</li>
+    </ul>
+</section>
+
+<!-- Contact Section -->
+<section id="contact" class="section">
+    <h2>Contact Us</h2>
+    <p>For inquiries, feel free to reach out:</p>
+    <ul>
+        <li>Email : swamipolytechnic@gmail.com</li>
+        <li>Phone: 02181 221321</li>
+        <li>Address:604/2, NEAR BHAKTA NIWAS, GANGAPUR ROAD, AKKALKOT</li>
+    </ul>
+
+    <h3>Send a Message</h3>
+    <form>
+        <label for="name">Name:</label><br>
+        <input type="text" id="name" name="name" placeholder="Your Name" style="width:100%;padding:8px;"><br><br>
+
+        <label for="email">Email:</label><br>
+        <input type="email" id="email" name="email" placeholder="Your Email" style="width:100%;padding:8px;"><br><br>
+
+        <label for="message">Message:</label><br>
+        <textarea id="message" name="message" rows="5" placeholder="Your Message" style="width:100%;padding:8px;"></textarea><br><br>
+
+        <input type="submit" value="Submit" class="btn">
+    </form>
+</section>
+
+<!-- Footer -->
+<footer>
+    &copy; 2026 SVSMD's College. All Rights Reserved.
+</footer>
+
+</body>
+</html>
